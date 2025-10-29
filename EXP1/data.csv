@@ -1,0 +1,7 @@
+Age,Gender,Income,PrevPurchase,Product
+Young,Male,High,Laptop,Mobile
+Young,Female,Medium,Mobile,Mobile
+Old,Male,High,Laptop,Laptop
+Old,Female,Low,Mobile,Laptop
+Young,Female,High,Laptop,Mobile
+Old,Male,Medium,Mobile,Laptop

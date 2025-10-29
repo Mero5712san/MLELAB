@@ -1,0 +1,9 @@
+Mean_R,Mean_G,Mean_B,Texture,Label
+125,130,120,0.20,Healthy
+140,145,138,0.18,Healthy
+80,90,70,0.65,Diseased
+75,85,68,0.70,Diseased
+135,128,140,0.22,Healthy
+78,88,72,0.60,Diseased
+120,118,125,0.25,Healthy
+82,95,75,0.68,Diseased
